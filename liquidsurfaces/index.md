@@ -14,7 +14,7 @@ Currently this working group includes (alphabetical order on the facilities): AP
 | date | host | topic | notes |
 | --- | --- | --- | --- |
 | 2027.05 (tentative) | APS/ChemMatCARS (U Chicago, UIC)  | t.b.d | to come |
-| 2027.01.12 | PETRA III/P08, NSLS-II/12ID, Soleil/SIRIUS | 1. GIXOS-peudoreflectivity python library from P08/12ID and from SIRIUS; 2. how does 12ID make the control for multimodal liquid surface scattering easy for user while maintaining flexibility | to come |
+| 2027.01.12 | PETRA III/P08, NSLS-II/12ID, Soleil/SIRIUS | 1. GIXOS-peudoreflectivity python library from P08+12ID and from SIRIUS; 2. how does 12ID make the control for multimodal liquid surface scattering easy for user while maintaining flexibility | to come |
 | 2026.09.15 | Uni-Kiel / LISA (PETRA III/P08) | the latest scientific and technological developments at LISA at P08, PETRA III, the latest steps towards FAIR and AI ready workflows in the DAPHNE4NFDI project | [talk](http://www.reflectometry.org/liquidsurfaces/talk_2026-09.pdf) |
 | 2026.06.09 | Diamond Light Source / I07 | Diamond Light Source / I07 - the surface and scattering beamline. | to come |
 | 2026.03.17 | ILL / FIGARO | ILL / FIGARO: research areas covered by the liquid surface scattering at ILL - one of the most powerful neutron sources, mainly using neutron reflectometry, but as well off-specular scattering and GISANS. | [talk](http://www.reflectometry.org/liquidsurfaces/talk_2026-03.pdf), [note 2026-03](http://www.reflectometry.org/liquidsurfaces/note_2026-03) |
